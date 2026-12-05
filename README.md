@@ -35,6 +35,10 @@ https://github.com/Rekember-dev/rekember-deploy
 
 ---
 
+### Rekember Dev Suite
+Expanded parser and development kit by Malocus
+https://ro-dev-suite.vercel.app/sprite-viewer
+
 ## Project Structure Overview
 
 - `rekember-server` → Game logic and systems  
