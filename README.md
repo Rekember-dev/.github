@@ -36,8 +36,11 @@ https://github.com/Rekember-dev/rekember-deploy
 ---
 
 ### Rekember Dev Suite
-Expanded parser and development kit by Malocus
+Expanded parser and development kit by Malocus.<p>
+Includes Effects, Sprites, Skills, Items and more.<p>
 https://ro-dev-suite.vercel.app/sprite-viewer
+
+---
 
 ## Project Structure Overview
 
